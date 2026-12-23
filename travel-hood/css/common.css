@@ -1,0 +1,566 @@
+@import url('https://fonts.googleapis.com/css2?family=Gayathri:wght@100;400;700&family=Montserrat:wght@100;400;600;700&family=Inria+Sans:wght@400;700&display=swap');
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #fff;
+  font-family: "Gayathri", Arial, Helvetica, sans-serif;
+  font-weight: 400;
+}
+
+a {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:hover {
+  transition: 0.8s;
+  -webkit-transition: 0.4s;
+  opacity: 0.5;
+}
+
+@font-face {
+  font-family: "Gayathri";
+  font-weight: 400;
+  src: url("../fonts/fontfile/Gayathri-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Gayathri";
+  font-weight: 700;
+  src: url("../fonts/fontfile/Gayathri-Bold.ttf");
+}
+
+@font-face {
+  font-family: "Gayathri";
+  font-weight: 100;
+  src: url("../fonts/fontfile/Gayathri-Thin.ttf");
+}
+
+.hero {
+  width: 100%;
+  background: url("../img/top/backgroundImgPc.png") no-repeat top center;
+  background-size: 100%;
+}
+
+.discovery {
+  width: 100%;
+  background: url("../img/cheaptravelnew.png") no-repeat top center;
+  background-size: 100%;
+}
+
+.container {
+  width: 93%;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9;
+  width: 100%;
+  padding: 44px 0 37px;
+  background: rgba(0,0,0,0.3);
+  border-bottom: 1px solid #fff;
+}
+
+header .row {
+  align-items: center;
+}
+
+.gnav {
+  font-size: 18px;
+  text-align: center;
+}
+
+.gnav ul li {
+  margin-right: 38px;
+}
+
+.gnav ul li:first-child {
+  margin-right: 46px;
+}
+
+.gnav ul li:last-child {
+  margin-right: 12px;
+}
+
+.hero-content {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 283px 0 203px;
+  text-align: center;
+}
+
+.hero-content h2 {
+  padding: 0 0 30px;
+  font-size: 45px;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.pop-up {
+  background-color: #fff;
+  color: black;
+  max-width: 1280px;
+  width: 80%;
+  height: 27%;
+  padding: 20px 43px;
+  text-align: left;
+  position: absolute;
+  top: 100%;               
+  left: 50%;          
+  font-weight: 700;
+  transform: translate(-50%, -48%);
+  box-shadow: 0px 4px 10px 0px rgba(0,0,0,0.5);
+}
+
+.pop-up h2 {
+  font-size: 30px;
+  padding-bottom: 16px;
+}
+
+.pop-up h3 {
+  font-size: 20px;
+}
+
+.pop-up h3 strong {
+  color: #0281F6;
+  padding: 0 30px 0 0;
+}
+
+.pop-up h3, .pop-up p {
+  padding: 0 0 14px;
+}
+
+.pop-up p {
+  font-weight: 400;
+  font-size: 16px;
+  padding-left: 103px;
+}
+
+.grey {
+  color: grey;
+}
+
+.wrapper {
+  margin: 0 auto;
+  max-width: 1280px;
+}
+
+.trending {
+  padding: 185px 0px 103px;
+  color: #000;
+}
+
+.trending h2 {
+  font-size: 30px;
+  padding: 0 42px;
+  font-weight: 700;
+}
+
+.card-slider {
+  position: relative;
+  padding: 33px 48px;
+}
+
+.card {
+  background: #fff;
+  width: 296px;
+  padding: 0px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  margin: 0 48px;
+  transition: transform 0.5s ease;
+}
+
+.card h3, .card p, .bottom {
+  padding: 14px 21px 0;
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.card p {
+  line-height: 1.2;
+  font-size: 16px;
+  font-weight: 400;
+  padding-bottom: 30px;
+}
+
+.left {
+  left: 95px;
+}
+
+.vector {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.right {
+  right: 95px;
+}
+
+.bottom {
+  text-align: right;
+  padding-bottom: 13px;
+}
+
+.dots {
+  padding: 10px 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  background-color: #808080;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.happening {
+  padding: 0 0 77px;
+  color: #000;
+}
+
+.happening h2 {
+  padding: 0 42px 35px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.happening ul {
+  text-align: center;
+}
+
+.happening ul.row {
+  justify-content: center;
+  padding: 0 0 111px;
+  margin-left: 10px;
+  gap: 100px;
+}
+
+.happening ul li {
+  position: relative;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.happening .taps li::after {
+  position: absolute;
+  content: "";
+  left: 50%;
+  bottom: -11px;
+  width: 138%;
+  height: 5px;
+  transform: translateX(-49%);
+  background-color: #0281F6;
+  border-radius: 5px;
+}
+
+.tab-images {
+  padding: 0 65px;
+  gap: 30px;
+}
+
+.tab-images h3 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.tab-images p {
+  font-size: 16px;
+  padding: 12px 0 15px;
+  font-weight: 400;
+}
+
+.ul1 {
+  flex: 3;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ul1 li {
+  position: relative;
+  padding: 0 0 13px;
+}
+
+.caption {
+  color: #fff;
+  text-align: left;
+  position: absolute;
+  bottom: 45px;
+  left: 45px;
+}
+
+.ul2 {
+  flex: 1;
+}
+
+.ul2 li {
+  position: relative;
+  padding: 0 0 84px;
+}
+
+.ul2 .caption {
+  color: #000;
+  bottom: 4px;
+  left: 0px;
+}
+
+.ul2 .caption p {
+  padding-top: 15px;
+}
+
+.footer-div {
+  margin-left: calc(-50vw + 50%);
+  width: 100vw;
+  background-color: #1E1E1E;
+}
+
+footer {
+  max-width: 1280px;
+  padding: 44px 43px;
+  margin: 0 auto;
+  background-color: #1E1E1E;
+}
+
+footer .footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-nav, footer form, .social-media {
+  padding-top: 11px;
+}
+
+footer .footer-nav ul{
+  padding-top: 7px;
+  width: 110px;
+  padding-left: 5px;
+}
+
+footer .footer-nav ul:first-child {
+  margin-right: 10px;
+}
+
+.footer-nav ul li {
+  padding-bottom: 13px;
+}
+
+.footer-nav ul li:last-child {
+  padding-bottom: 0px;
+}
+
+footer .form-div {
+  position: relative;
+}
+
+footer form input {
+  width: 283px;
+  height: 33px;
+  margin-bottom: 22px;
+}
+
+footer form button {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translate(-40%,-90%);
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer
+}
+
+.social-media li{
+  margin-right: 13px;
+}
+
+.social-media li:last-child {
+  margin-right: 0;
+}
+
+.discovery-main {
+  padding: 100px 44px 83px;
+  color: #000;
+}
+
+.discovery-main h2 {
+  font-size: 45px;
+  line-height: 1.15;
+  padding-bottom: 49px;
+  font-weight: 700;
+}
+
+.left-text {
+  width: 35%;
+  padding-right: 20px;
+}
+
+.left-text p {
+  line-height: 1.25;
+}
+
+.right-review {
+  padding: 12px 8px;
+  width: 62%;
+}
+
+.post {
+  margin-bottom: 68px;
+}
+
+.post .row {
+  justify-content: left;
+  padding-bottom: 43px;
+}
+
+.right-review h3 {
+  padding-left: 28px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.post img {
+  margin-top: -12px;
+}
+
+.right-review p {
+  padding-right: 95px;
+  padding-bottom: 37px;
+  font-size: 16px;
+  text-align: justify;
+  line-height: 1.2;
+}
+
+.right-review .post:last-of-type {
+  margin-bottom: 55px;
+}
+
+.news header {
+  background: #fff;
+}
+
+.news header .gnav ul {
+  padding-top: 5px;
+  padding-right: 10px;
+}
+
+.news header .gnav ul li {
+  margin-right: 24px;
+}
+
+.news header .gnav ul li:last-child {
+  margin-right: 0px;
+}
+
+.news header .gnav ul li a {
+  color: #000;
+}
+
+.news .hero-content {
+  margin: 0 auto;
+  max-width: 1280px;
+  padding: 135px 44px 0;
+  padding-top: 135px;
+}
+
+.img-container {
+  width: 50%;
+  position: relative;
+}
+
+.img-container img {
+  display: block;
+}
+
+.center-text {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-43%, -62%);
+}
+
+.center-text h2 {
+  padding-bottom: 20px; 
+}
+
+.center-text p {
+  padding-left: 20px;
+  font-size: 20px;
+  font-weight: 700px;
+  padding-bottom: 4px;
+}
+
+.right-main {
+  padding-top: 120px;
+  text-align: left;
+  width: 40%;
+  color:#000;
+}
+
+.right-main h2 {
+  padding-bottom: 23px;
+}
+
+.right-main h3 {
+  font-size: 30px;
+  font-weight: 700;
+  padding-bottom: 20px;
+}
+
+.right-main h4 {
+  font-size: 20px;
+  font-weight: 700;
+  padding-bottom: 23px;
+}
+
+.right-main p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  padding-bottom: 32px;
+}
+
+.right-main a {
+  background-color: #0281F6;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 19px 16px 12px;
+  border-radius: 10px;
+}
+
+.right-main a:hover {
+  background-color: transparent;
+  border: 1px solid #0281F6;
+  color: #0281F6;
+}
