@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: "https://Swam-Htet-Paing.github.io/portfolio/"
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v6
